@@ -27,8 +27,12 @@ user role
 **Post**
 
 support markdown type and richeditor model
-support upload attachment to the post
-support post view count.
+support upload attachment to the post (limited to image and zip, limit size to 5M)
+support post view count.(one ip one day as one count)
+search post contents.
+"private" or "public" blog status. "draft" - auto save
+Share to "weibo" "weixin"
+"weibo" use login, webo auth
 
 **Comment**
 
@@ -36,7 +40,7 @@ register user can post comment, and delete his comment.
 
 **tag**
 
-a post can have multiple tags.
+a post can have multiple tags. 
 
 **filter**
 
