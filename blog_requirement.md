@@ -56,3 +56,59 @@ admin user can change user role.
 admin user can delete/update all post and comment.
 editor user can only delete/update his post.
 
+
+**blog api**
+cache, redis,
+role check
+search
+dubbo, 
+zookeeper,
+performance
+upload attachment api.
+Weixin user integration
+
+**APP**
+markdown lib
+UI 
+support attachment(?)
+cache(?)
+db? persistence.
+rest api(?)
+
+**Front**
+Auto-deployment
+js testing
+Weixin APP.
+hightlight
+upload attachment.
+
+
+**Automation**
+Auto-testing (testing web site)
+APP automation
+
+
+**LDJ**
+familiar with existing product(web site and app) Exsiting issue/pain in LDJ (9/25)
+dubbo sharing
+familiar with existing code(web site and app)
+meeting with product team(QA, tech challenge, reuse existing LDJ system.)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
